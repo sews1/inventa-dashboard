@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Product A",
+      "price": 50000,
+      "stock": 20
+    },
+    {
+      "id": "2",
+      "name": "Product B",
+      "price": 75000,
+      "stock": 15
+    },
+    {
+      "name": "c pro",
+      "price": 80000,
+      "stock": 90,
+      "id": "8e1e"
+    },
+    {
+      "name": "D",
+      "price": 30000,
+      "stock": 42,
+      "id": "6fa8"
+    }
+  ]
+}
